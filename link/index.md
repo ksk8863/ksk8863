@@ -4,12 +4,10 @@ layout: publications
 
 # Link
 [포탈](https://portal.korea.ac.kr/front/Intro.kpd), [블랙보드](https://kulms.korea.ac.kr/), [메일](https://mail.google.com/mail/u/1/?ogbl#inbox) <br>
-[CFDkim](https://mathematicians.korea.ac.kr/cfdkim/), [웹하드](http://cfdkimkorea.webhard.co.kr/) <br>
-[구글스칼라](https://scholar.google.co.kr/), [SCI-Hub](https://sci-hub.mksa.top/) <br>
+[CFDkim](https://mathematicians.korea.ac.kr/cfdkim/) <br>
+[구글스칼라](https://scholar.google.co.kr/) <br>
 [WOS](https://mjl.clarivate.com/home), [Clarivate(JCR)](https://jcr.clarivate.com/jcr/home) <br>
 [연구포탈](https://rms.korea.ac.kr), [연구재단](https://www.nrf.re.kr/biz/notice/list?menu_no=362), [연구시스템](https://ernd.nrf.re.kr/index.do) , [기초연](https://bsr.korea.ac.kr/bsr/materials/Materials.do) [연구재단질의](https://www.nrf.re.kr/biz/question/qna/list?menu_no=47)<br>
-[하이브레인](https://www.hibrain.net/recruitment) <br>
-[턴잇인](https://www.turnitin.com/ko) <br>
 [구글](https://www.google.co.kr/), [네이버](https://www.naver.com/)  <br>
 [과학데이터교육센터](https://kacademy.kisti.re.kr/)  <br>
 [CoLab(코랩)](https://colab.research.google.com/)  <br>
