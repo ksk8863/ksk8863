@@ -93,7 +93,7 @@ Ph.D.(2021) [**<u> Numerical analysis and simulation of partial differential equ
 
 ### Submitted revision
 
-  1. Conditional Monte Carlo simulation for pricing step-down equity-linked securities [**<u> (20261120) </u>**](https://ef.msp.org/submit/jksiam) Eunwoo Choi, Donggeon Kim, Sangjun Oh, Sangkwon Kim, submitted revision, Journal of the Korean Society for Industrial and Applied Mathematics, 2026.
+  1. Conditional Monte Carlo simulation for pricing step-down equity-linked securities [**<u> (20261120) </u>**](https://ef.msp.org/status.php?p_id=278767&cr=683D3959C2) Eunwoo Choi, Donggeon Kim, Sangjun Oh, Sangkwon Kim, submitted revision, Journal of the Korean Society for Industrial and Applied Mathematics, 2026.
   2. A smoothed particle hydrodynamics method with a discrete maximum bound principle and exact mass conservation for the advected conservative Allen–Cahn equation with particle shifting [**<u> (20261111) </u>**](https://aimspress.jams.pub/) Sangkwon Kim, submitted revision, Electronic Research Archive, 2026.
   3. A conservative alternating direction explicit scheme for the Cahn-Hilliard equation on nonuniform grids [**<u> (20260805) </u>**](https://www.editorialmanager.com/MATCOM/) Sangkwon Kim, Hyundong Kim, submitted revision, Mathematics and Computers in Simulation, 2026.
 
