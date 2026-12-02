@@ -90,14 +90,11 @@ Ph.D.(2021) [**<u> Numerical analysis and simulation of partial differential equ
   2. A hybrid smoothed particle hydrodynamics and thin-film method for the internal flow of pinned sessile drops under evaporation [**<u> (20261111) </u>**](https://aimspress.jams.pub/) Sangkwon Kim, under review, AIMS Mathematics, 2026.
   3. Curv-PINN: A closure-free physics-informed neural network for the surface Allen–Cahn equation [**<u> (submitted) </u>**](https://www.editorialmanager.com/MATCOM/) Hyundong Kim, Sangkwon Kim, under review, Mathematics and Computers in Simulation, 2026.
 
-### In revision
-
-  1. A conservative alternating direction explicit scheme for the Cahn-Hilliard equation on nonuniform grids [**<u> (20260805) </u>**](https://www.editorialmanager.com/MATCOM/) Sangkwon Kim, Hyundong Kim, in revision, Mathematics and Computers in Simulation, 2026.
-
 ### Submitted revision
 
   1. Conditional Monte Carlo simulation for pricing step-down equity-linked securities [**<u> (20261120) </u>**](https://ef.msp.org/submit/jksiam) Eunwoo Choi, Donggeon Kim, Sangjun Oh, Sangkwon Kim, submitted revision, Journal of the Korean Society for Industrial and Applied Mathematics, 2026.
   2. A smoothed particle hydrodynamics method with a discrete maximum bound principle and exact mass conservation for the advected conservative Allen–Cahn equation with particle shifting [**<u> (20261111) </u>**](https://aimspress.jams.pub/) Sangkwon Kim, submitted revision, Electronic Research Archive, 2026.
+  3. A conservative alternating direction explicit scheme for the Cahn-Hilliard equation on nonuniform grids [**<u> (20260805) </u>**](https://www.editorialmanager.com/MATCOM/) Sangkwon Kim, Hyundong Kim, submitted revision, Mathematics and Computers in Simulation, 2026.
 
 
 <br/>
