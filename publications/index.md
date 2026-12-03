@@ -2,10 +2,10 @@
 layout: publications
 ---
 
-# Publications (update: 2026.12.02)
+# Publications (update: 2026.12.04)
 
 ##### ORCID: [0000-0002-8495-819X](https://orcid.org/0000-0002-8495-819X), [0009-0004-1902-6507](https://orcid.org/0009-0004-1902-6507)
-SCIE/SSCI: 46, ESCI/KCI: 4, Book: 21
+SCIE/SSCI: 46, ESCI/KCI: 5, Book: 21
 
 ## Thesis
 M.S.(2018.08) [**<u> Numerical simulation of the fluid flow on stairs.</u>**](https://dcollection.korea.ac.kr/srch/srchDetail/000000081490)<br>
@@ -69,6 +69,7 @@ Ph.D.(2021) [**<u> Numerical analysis and simulation of partial differential equ
  2. [**<u> Domain of influence of local volatility function on the solutions of the general Black-Scholes equation.</u>**](https://doi.org/10.7468/jksmeb.2020.27.1.43) Hyundong Kim, **Sangkwon Kim**, Hyunsoo Han, Hanbyeol Jang, Chaeyoung Lee, and Junseok Kim, *Journal of the Korean Society of Mathematical Education Series B: The Pure and Applied Mathematics (J. Korean Soc. Math. Educ. Ser. B Pure Appl. Math.)*, 27(1), 43-50, 2020.02.29. ISSN 1226-0657, EISSN 2287-6081. Not in JCR (KCI). **Not in JCR 2025 (KCI).** [**<u> PDF </u>**](https://github.com/ksk8863/ksk8863/raw/master/publications/paper_PDF/E2.%20Domain%20of%20influence%20of%20local%20volatility%20function%20on%20the%20solutions%20of%20the%20general%20Black-Scholes%20equation.pdf)
  3. [**<u> Fast pricing of four-asset equity-linked securities using brownian bridge.</u>**](https://doi.org/10.12941/jksiam.2021.25.082) Changwoo Yoo, Yongho Choi, **Sangkwon Kim**, Soobin Kwak, Youngjin Hwang, and Junseok Kim, *Journal of the Korean Society for Industrial and Applied Mathematics (J. Korean Soc. Ind. Appl. Math.)*, 25(3), 82-92, 2021.09.25. ISSN 1226-9433, EISSN 1229-0645. JCR 2020 (ESCI): no IF. **JCR 2025 (ESCI): IF 0.7, Q4 (268/347).** [**<u> PDF </u>**](https://github.com/ksk8863/ksk8863/raw/master/publications/paper_PDF/E3.%20Fast%20pricing%20of%20four-asset%20equity-linked%20securities%20using%20brownian%20bridge.pdf)
  4. [**<u> Efficient and accurate finite difference method for the four underlying asset ELS.</u>**](https://doi.org/10.7468/jksmeb.2021.28.4.329) Hyeongseok Hwang, Yongho Choi, Soobin Kwak, Youngjin Hwang, **Sangkwon Kim**, and Junseok Kim, *Journal of the Korean Society of Mathematical Education Series B: The Pure and Applied Mathematics (J. Korean Soc. Math. Educ. Ser. B Pure Appl. Math.)*, 28(4), 329-341, 2021.11.30. ISSN 1226-0657, EISSN 2287-6081. Not in JCR (KCI). **Not in JCR 2025 (KCI).** [**<u> PDF </u>**](https://github.com/ksk8863/ksk8863/raw/master/publications/paper_PDF/E4.%20Efficient%20and%20accurate%20finite%20difference%20method%20for%20the%20four%20underlying%20asset%20ELS.pdf)
+ 5. [**<u> Conditional Monte Carlo simulation for pricing step-down equity-linked securities.</u>**](https://ef.msp.org/status.php?p_id=278767&cr=683D3959C2) Eunwoo Choi, Donggeon Kim, Sangjun Oh, and **Sangkwon Kim**, *Journal of the Korean Society for Industrial and Applied Mathematics (J. Korean Soc. Ind. Appl. Math.)*, accepted, 2026.12.04. ISSN 1226-9433, EISSN 1229-0645. **JCR 2025 (ESCI): IF 0.7, Q4 (268/347).**
 
 
 ### Submitted
@@ -93,9 +94,8 @@ Ph.D.(2021) [**<u> Numerical analysis and simulation of partial differential equ
 
 ### Submitted revision
 
-  1. Conditional Monte Carlo simulation for pricing step-down equity-linked securities [**<u> (20261120) </u>**](https://ef.msp.org/status.php?p_id=278767&cr=683D3959C2) Eunwoo Choi, Donggeon Kim, Sangjun Oh, Sangkwon Kim, submitted revision, Journal of the Korean Society for Industrial and Applied Mathematics, 2026.
-  2. A smoothed particle hydrodynamics method with a discrete maximum bound principle and exact mass conservation for the advected conservative Allen–Cahn equation with particle shifting [**<u> (20261111) </u>**](https://aimspress.jams.pub/) Sangkwon Kim, submitted revision, Electronic Research Archive, 2026.
-  3. A conservative alternating direction explicit scheme for the Cahn-Hilliard equation on nonuniform grids [**<u> (20260805) </u>**](https://www.editorialmanager.com/MATCOM/) Sangkwon Kim, Hyundong Kim, submitted revision, Mathematics and Computers in Simulation, 2026.
+  1. A smoothed particle hydrodynamics method with a discrete maximum bound principle and exact mass conservation for the advected conservative Allen–Cahn equation with particle shifting [**<u> (20261111) </u>**](https://aimspress.jams.pub/) Sangkwon Kim, submitted revision, Electronic Research Archive, 2026.
+  2. A conservative alternating direction explicit scheme for the Cahn-Hilliard equation on nonuniform grids [**<u> (20260805) </u>**](https://www.editorialmanager.com/MATCOM/) Sangkwon Kim, Hyundong Kim, submitted revision, Mathematics and Computers in Simulation, 2026.
 
 
 <br/>
