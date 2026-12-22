@@ -2,10 +2,10 @@
 layout: publications
 ---
 
-# Publications (update: 2026.12.12)
+# Publications (update: 2026.12.22)
 
 ##### ORCID: [0000-0002-8495-819X](https://orcid.org/0000-0002-8495-819X), [0009-0004-1902-6507](https://orcid.org/0009-0004-1902-6507)
-SCIE/SSCI: 46, ESCI/KCI: 5, Book: 21
+SCIE/SSCI: 47, ESCI/KCI: 5, Book: 21
 
 ## Thesis
 M.S.(2018.08) [**<u> Numerical simulation of the fluid flow on stairs.</u>**](https://dcollection.korea.ac.kr/srch/srchDetail/000000081490)<br>
@@ -60,6 +60,7 @@ Ph.D.(2021) [**<u> Numerical analysis and simulation of partial differential equ
   44. [**<u> Restoration of partially damaged fingerprints using a partial differential equation</u>**](https://doi.org/10.1016/j.patcog.2025.112694) **Sangkwon Kim**, Yibao Li, Soobin Kwak, and Junseok Kim, *Pattern Recognition (Pattern Recognit.)*, 172, 112694, 2025.11.20. ISSN 0031-3203, EISSN 1873-5142. JCR 2024 (SCIE): IF 7.6, Q1 (33/368). **JCR 2025 (SCIE): IF 9.1, Q1 (26/370).** [**<u> PDF </u>**](https://github.com/ksk8863/ksk8863/raw/master/publications/paper_PDF/44.%20Restoration%20of%20partially%20damaged%20fingerprints%20using%20a%20partial%20differential%20equation.pdf)
   45. [**<u> Hydrodynamics of helical bacteria with polar flagella</u>**](https://doi.org/10.1063/5.0332899) **Sangkwon Kim**, Wanho Lee, Yongsam Kim, and Sookkyung Lim, *Physics of Fluids (Phys. Fluids)*, 38(6), 061912, 2026.06.25. ISSN 1070-6631, EISSN 1089-7666. **JCR 2025 (SCIE): IF 3.8, Q1 (5/43).** [**<u> PDF </u>**](https://github.com/ksk8863/ksk8863/raw/master/publications/paper_PDF/45.%20Hydrodynamics%20of%20helical%20bacteria%20with%20polar%20flagella.pdf)
   46. [**<u> Unconditionally maximum bound principle preserving algorithm for the 3D Allen–Cahn equation with a time-dependent logarithmic potential</u>**](https://www.sciencedirect.com/science/article/pii/S0168927426002552?dgcid=coauthor) **Sangkwon Kim**, Juho Ma, Ke Zhang, Soobin Kwak, and Junseok Kim, *Applied Numerical Mathematics (Appl. Numer. Math.)*, 233, 24-36, 2026.11.27. ISSN 0168-9274, EISSN 1873-5460. **JCR 2025 (SCIE): IF 2.3, Q1 (54/347).** [**<u> PDF </u>**](https://github.com/ksk8863/ksk8863/raw/master/publications/paper_PDF/46.%20Unconditionally%20maximum%20bound%20principle%20preserving%20algorithm%20for%20the%203D%20Allen-Cahn%20equation%20with%20a%20time-dependent%20logarithmic%20potential.pdf)
+  47. [**<u> A smoothed particle hydrodynamics method with a discrete maximum bound principle and exact mass conservation for the advected conservative Allen–Cahn equation with particle shifting</u>**](https://www.aimspress.com/journal/era) **Sangkwon Kim**, *Electronic Research Archive (Electron. Res. Arch.)*, accepted, 2026.12.15. EISSN 2688-1594. **JCR 2025 (SCIE): IF 1.2, Q1 (116/499).**
       
 
 
@@ -70,6 +71,33 @@ Ph.D.(2021) [**<u> Numerical analysis and simulation of partial differential equ
  3. [**<u> Fast pricing of four-asset equity-linked securities using brownian bridge.</u>**](https://doi.org/10.12941/jksiam.2021.25.082) Changwoo Yoo, Yongho Choi, **Sangkwon Kim**, Soobin Kwak, Youngjin Hwang, and Junseok Kim, *Journal of the Korean Society for Industrial and Applied Mathematics (J. Korean Soc. Ind. Appl. Math.)*, 25(3), 82-92, 2021.09.25. ISSN 1226-9433, EISSN 1229-0645. JCR 2020 (ESCI): no IF. **JCR 2025 (ESCI): IF 0.7, Q4 (268/347).** [**<u> PDF </u>**](https://github.com/ksk8863/ksk8863/raw/master/publications/paper_PDF/E3.%20Fast%20pricing%20of%20four-asset%20equity-linked%20securities%20using%20brownian%20bridge.pdf)
  4. [**<u> Efficient and accurate finite difference method for the four underlying asset ELS.</u>**](https://doi.org/10.7468/jksmeb.2021.28.4.329) Hyeongseok Hwang, Yongho Choi, Soobin Kwak, Youngjin Hwang, **Sangkwon Kim**, and Junseok Kim, *Journal of the Korean Society of Mathematical Education Series B: The Pure and Applied Mathematics (J. Korean Soc. Math. Educ. Ser. B Pure Appl. Math.)*, 28(4), 329-341, 2021.11.30. ISSN 1226-0657, EISSN 2287-6081. Not in JCR (KCI). **Not in JCR 2025 (KCI).** [**<u> PDF </u>**](https://github.com/ksk8863/ksk8863/raw/master/publications/paper_PDF/E4.%20Efficient%20and%20accurate%20finite%20difference%20method%20for%20the%20four%20underlying%20asset%20ELS.pdf)
  5. [**<u> Conditional Monte Carlo simulation for pricing step-down equity-linked securities.</u>**](https://ef.msp.org/status.php?p_id=278767&cr=683D3959C2) Eunwoo Choi, Donggeon Kim, Sangjun Oh, and **Sangkwon Kim**, *Journal of the Korean Society for Industrial and Applied Mathematics (J. Korean Soc. Ind. Appl. Math.)*, accepted, 2026.12.04. ISSN 1226-9433, EISSN 1229-0645. **JCR 2025 (ESCI): IF 0.7, Q4 (268/347).**
+
+
+### Submitted
+
+  1. Reconstruction of convexity-preserving local volatility functions [**<u> (in preparation) </u>**](https://www.editorialmanager.com/eswa) Sangkwon Kim, Jian Wang, Soobin Kwak, Hyundong Kim, Yunjae Nam, Junseok Kim, to be submitted, Expert Systems with Applications, 2026.
+  2. Classification of N-component data using the vector-valued Allen–Cahn equations [**<u> (20261218) </u>**](https://www.editorialmanager.com/cviu/) Junseok Kim, Hyun Geun Lee, Youngjin Hwang, Soobin Kwak, Seokjun Ham, Sangkwon Kim, submitted, Computer Vision and Image Understanding, 2026.
+  3. A three-phase conservative Allen–Cahn model for wetting in smoothed particle hydrodynamics [**<u> (20261217) </u>**](https://mc.manuscriptcentral.com/cicp) Sangkwon Kim, submitted, Communications in Computational Physics, 2026.
+  4. BS-GAN: Region-aware Chest X-ray Bone Suppression using PDE-guided GAN [**<u> (20261212) </u>**](https://www.editorialmanager.com/cmpb/) Yunseong Cho, Young Kim, Keunhoo Kim, Sangkwon Kim, Junseok Kim, Seungsang Oh, Sangjun Lee, Subin Bae, Donggyu Lee, submitted, Computer Methods and Programs in Biomedicine, 2026.
+  5. A conservative Allen–Cahn wetting boundary for smoothed particle hydrodynamics [**<u> (20261202) </u>**](https://pof.peerx-press.org/) Sangkwon Kim, submitted, Physics of Fluids, 2026.
+  6. A one-step adaptive explicit method for the surface Allen–Cahn equation [**<u> (20261125) </u>**](https://www.editorialmanager.com/ELSCAM) Sangkwon Kim, Hyundong Kim, submitted, Journal of Computational and Applied Mathematics, 2026.
+  7. Spectral analysis of wall treatments in weakly compressible SPH and an averaged GFDM dummy pressure [**<u> (20261125) </u>**](https://aimspress.jams.pub/) Sangkwon Kim, submitted, Electronic Research Archive, 2026.
+  8. An unconditionally stable numerical scheme for a conservative high-order Allen-Cahn equation [**<u> (20261003) </u>**](https://www.editorialmanager.com/injp) Sangkwon Kim, Meiyun Nan, Zhengang Li, Xinpei Wu, Junseok Kim, submitted, Indian Journal of Physics, 2026.
+  9. Time-step constraint for maximum-principle-preserving non-isothermal Allen-Cahn equation with logarithmic potential [**<u> (20260715) </u>**](https://www.editorialmanager.com/JMAA/) Juho Ma, Soobin Kwak, Ke Zhang, Zhengang Li, Sangkwon Kim, Junseok Kim, submitted, Journal of Mathematical Analysis and Applications, 2026.
+  10. Binary classification of noisy and imbalanced data using a high-order Allen-Cahn equation with a fidelity term [**<u> (20260330) </u>**](https://www.editorialmanager.com/ELSCAM) Sangkwon Kim, Youngjin Hwang, Junseok Kim, submitted, Journal of Computational and Applied Mathematics, 2026.
+
+### Under review
+
+  1. Simulation of multi-crystal dendritic growth with grain boundaries on a spherical surface [**<u> (20261115) </u>**](https://www.editorialmanager.com/jcomp/) Sangkwon Kim, under review, Journal of Computational Physics, 2026.
+  2. Curv-PINN: A closure-free physics-informed neural network for the surface Allen–Cahn equation [**<u> (submitted) </u>**](https://www.editorialmanager.com/MATCOM/) Hyundong Kim, Sangkwon Kim, under review, Mathematics and Computers in Simulation, 2026.
+
+### In revision
+
+  1. A hybrid smoothed particle hydrodynamics and thin-film method for the internal flow of pinned sessile drops under evaporation [**<u> (20261111) </u>**](https://aimspress.jams.pub/) Sangkwon Kim, in revision, AIMS Mathematics, 2026.
+
+### Submitted revision
+
+  1. A conservative alternating direction explicit scheme for the Cahn-Hilliard equation on nonuniform grids [**<u> (20260805) </u>**](https://www.editorialmanager.com/MATCOM/) Sangkwon Kim, Hyundong Kim, submitted revision, Mathematics and Computers in Simulation, 2026.
 
 
 <br/>
