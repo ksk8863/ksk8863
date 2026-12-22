@@ -81,15 +81,15 @@ Ph.D.(2021) [**<u> Numerical analysis and simulation of partial differential equ
   4. BS-GAN: Region-aware Chest X-ray Bone Suppression using PDE-guided GAN [**<u> (20261212) </u>**](https://www.editorialmanager.com/cmpb/) Yunseong Cho, Young Kim, Keunhoo Kim, Sangkwon Kim, Junseok Kim, Seungsang Oh, Sangjun Lee, Subin Bae, Donggyu Lee, submitted, Computer Methods and Programs in Biomedicine, 2026.
   5. A conservative Allen–Cahn wetting boundary for smoothed particle hydrodynamics [**<u> (20261202) </u>**](https://pof.peerx-press.org/) Sangkwon Kim, submitted, Physics of Fluids, 2026.
   6. A one-step adaptive explicit method for the surface Allen–Cahn equation [**<u> (20261125) </u>**](https://www.editorialmanager.com/ELSCAM) Sangkwon Kim, Hyundong Kim, submitted, Journal of Computational and Applied Mathematics, 2026.
-  7. Spectral analysis of wall treatments in weakly compressible SPH and an averaged GFDM dummy pressure [**<u> (20261125) </u>**](https://aimspress.jams.pub/) Sangkwon Kim, submitted, Electronic Research Archive, 2026.
-  8. An unconditionally stable numerical scheme for a conservative high-order Allen-Cahn equation [**<u> (20261003) </u>**](https://www.editorialmanager.com/injp) Sangkwon Kim, Meiyun Nan, Zhengang Li, Xinpei Wu, Junseok Kim, submitted, Indian Journal of Physics, 2026.
-  9. Time-step constraint for maximum-principle-preserving non-isothermal Allen-Cahn equation with logarithmic potential [**<u> (20260715) </u>**](https://www.editorialmanager.com/JMAA/) Juho Ma, Soobin Kwak, Ke Zhang, Zhengang Li, Sangkwon Kim, Junseok Kim, submitted, Journal of Mathematical Analysis and Applications, 2026.
-  10. Binary classification of noisy and imbalanced data using a high-order Allen-Cahn equation with a fidelity term [**<u> (20260330) </u>**](https://www.editorialmanager.com/ELSCAM) Sangkwon Kim, Youngjin Hwang, Junseok Kim, submitted, Journal of Computational and Applied Mathematics, 2026.
+  7. An unconditionally stable numerical scheme for a conservative high-order Allen-Cahn equation [**<u> (20261003) </u>**](https://www.editorialmanager.com/injp) Sangkwon Kim, Meiyun Nan, Zhengang Li, Xinpei Wu, Junseok Kim, submitted, Indian Journal of Physics, 2026.
+  8. Time-step constraint for maximum-principle-preserving non-isothermal Allen-Cahn equation with logarithmic potential [**<u> (20260715) </u>**](https://www.editorialmanager.com/JMAA/) Juho Ma, Soobin Kwak, Ke Zhang, Zhengang Li, Sangkwon Kim, Junseok Kim, submitted, Journal of Mathematical Analysis and Applications, 2026.
+  9. Binary classification of noisy and imbalanced data using a high-order Allen-Cahn equation with a fidelity term [**<u> (20260330) </u>**](https://www.editorialmanager.com/ELSCAM) Sangkwon Kim, Youngjin Hwang, Junseok Kim, submitted, Journal of Computational and Applied Mathematics, 2026.
 
 ### Under review
 
-  1. Simulation of multi-crystal dendritic growth with grain boundaries on a spherical surface [**<u> (20261115) </u>**](https://www.editorialmanager.com/jcomp/) Sangkwon Kim, under review, Journal of Computational Physics, 2026.
-  2. Curv-PINN: A closure-free physics-informed neural network for the surface Allen–Cahn equation [**<u> (submitted) </u>**](https://www.editorialmanager.com/MATCOM/) Hyundong Kim, Sangkwon Kim, under review, Mathematics and Computers in Simulation, 2026.
+  1. Spectral analysis of wall treatments in weakly compressible SPH and an averaged GFDM dummy pressure [**<u> (20261125) </u>**](https://aimspress.jams.pub/) Sangkwon Kim, under review, Electronic Research Archive, 2026.
+  2. Simulation of multi-crystal dendritic growth with grain boundaries on a spherical surface [**<u> (20261115) </u>**](https://www.editorialmanager.com/jcomp/) Sangkwon Kim, under review, Journal of Computational Physics, 2026.
+  3. Curv-PINN: A closure-free physics-informed neural network for the surface Allen–Cahn equation [**<u> (submitted) </u>**](https://www.editorialmanager.com/MATCOM/) Hyundong Kim, Sangkwon Kim, under review, Mathematics and Computers in Simulation, 2026.
 
 ### In revision
 
